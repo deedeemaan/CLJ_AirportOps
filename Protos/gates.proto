@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option csharp_namespace = "CLJ_AirportOps.Grpc";
+package gate;
+
+service GateSuggester {
+  rpc SuggestGate (GateRequest) returns (GateReply);
+}
+
+message GateRequest {
+  int32 terminalId = 1;
+  bool isInternational = 2;
+  string scheduledTime = 3; 
+}
+
+message GateReply {
+  int32 gateId = 1;
+  string gateCode = 2;
+  string message = 3;
+}

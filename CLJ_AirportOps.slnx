@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../CLJ_AirportOps.GrpcService/CLJ_AirportOps.GrpcService.csproj" Id="d5169a55-3c58-4a64-920f-231a66940864" />
+  <Project Path="../CLJ_AirportOps.MLApi/CLJ_AirportOps.MLApi.csproj" Id="26c706c7-9ce2-4dc5-a040-529bd478f0d9" />
+  <Project Path="CLJ_AirportOps.csproj" />
+</Solution>
